@@ -1,7 +1,12 @@
 Yii Framework 2 jui extension Change Log
 ========================================
 
-3.0.0 under development
+2.2.0 under development
+------------------------
+
+
+
+2.1.0 December 15, 2025
 ------------------------
 
 - Enh #113: Applying Yii2 coding standards (@s1lver)
