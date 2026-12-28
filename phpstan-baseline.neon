@@ -49,25 +49,7 @@ parameters:
 			path: src/DatePicker.php
 
 		-
-			message: '#^Parameter \#1 \$value of method yii\\i18n\\Formatter\:\:asDate\(\) expects DateTimeInterface\|int\|string\|null, array\|string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/DatePicker.php
-
-		-
 			message: '#^Parameter \#2 \$content of static method yii\\helpers\\BaseHtml\:\:tag\(\) expects string, null given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/DatePicker.php
-
-		-
-			message: '#^Parameter \#2 \$value of static method yii\\helpers\\BaseHtml\:\:hiddenInput\(\) expects string\|null, array\|string\|null given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/DatePicker.php
-
-		-
-			message: '#^Parameter \#2 \$value of static method yii\\helpers\\BaseHtml\:\:textInput\(\) expects string\|null, array\|string\|null given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/DatePicker.php
